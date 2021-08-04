@@ -1,4 +1,5 @@
 Gregory's Notes:
+
 New Features
 * Rating systems for players and dms
   * Dungeonlord alerts for low rating dms
@@ -40,6 +41,7 @@ Improvements
   * (Bonus) Add some other fns
 
 Zack's Notes:
+
 What features do you want implemented?
 
 * Rating system for players and DMs based on their quality
