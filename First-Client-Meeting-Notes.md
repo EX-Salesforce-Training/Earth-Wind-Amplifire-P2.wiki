@@ -1,3 +1,4 @@
+Gregory's Notes:
 New Features
 * Rating systems for players and dms
   * Dungeonlord alerts for low rating dms
@@ -37,3 +38,75 @@ Improvements
 * PlayerPage
   * Add a delete fn
   * (Bonus) Add some other fns
+
+Zack's Notes:
+What features do you want implemented?
+
+* Rating system for players and DMs based on their quality
+  if their score low enough -- alert their superior with an email
+  email a player if their conduct hasn't been great
+  freeze a user if their score is sufficiently low
+
+* subscription model based on price book, affected regularly
+
+* separate queues for circumstances of campaign
+  users are placed in a queue depending on region for quest
+  separate queues for homebrew campaigns / dnd module campaigns
+  in addition (+)
+
+* implementing calendar functionality
+  dates for the next session
+  subscription charge dates
+  workflow rule to remind people when their next session is coming up
+
+what might we need to know about the org to implement them?
+
+* Change metadata before deploying
+- Autoresponse rules need to be 
+- email templates 
+
+* character creation page
+  * uses callout service 
+  * test for this fails on a null, needs to be updated to handle this
+
+Are there any features in particular that you'd think would be good candidates for migration
+to an aura component?
+
+* Player signup page
+* Player information page
+* Party page, party their in, parties they have access to
+* Campaign page (might be redundant)
+
+
+Are there any deployment issues that might come up?
+
+* Could not pull pricebooks, rather than deploying directly
+import with the wizard / data import tool
+
+* Will not be able to deploy to a fresh org, need to change the
+org type by creating a site b/c user permissions have to be set
+automatically
+
+* enable metadata API
+
+What are some roadblocks we might run into when working with your data?
+
+* RegionTrigger - realms + regions, prevents you from selecting a realm
+that's not in that specified region, callout to the trigger handler
+has been commented out for testing, uncomment it
+
+* Pricebooks issues with imports because of access control + visibility
+  * Linked to an owner ID that didn't exist on the fresh org
+
+Are there any tweaks / bugs that need to be fixed before we start?
+
+* RegionTrigger, try to select a region but not a realm it will throw a
+boat load of errors, may want to make the realm selected first and then
+the region
+
+* One test that didn't work properly, partyPageTest, tests the ability to
+select a single party based on what you click and get info on that party,
+the final System.Assert at the end that can never turn out to be true
+
+Any existing processes / flows/ processes / triggers that we should be aware of   when implementing anything?
+* star queue, under Jacob's name, needs to be updated to a new name
