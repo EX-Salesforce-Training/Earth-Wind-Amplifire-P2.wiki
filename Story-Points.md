@@ -17,3 +17,5 @@ Maps to:
 * Medium = 6 hours
 * Intermediate = 4 hours
 * Easy = 2 hours
+
+Story Point Total Hours: 38
