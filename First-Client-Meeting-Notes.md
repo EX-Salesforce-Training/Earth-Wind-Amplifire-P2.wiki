@@ -48,25 +48,20 @@ What features do you want implemented?
   if their score low enough -- alert their superior with an email
   email a player if their conduct hasn't been great
   freeze a user if their score is sufficiently low
-
 * subscription model based on price book, affected regularly
-
 * separate queues for circumstances of campaign
-  users are placed in a queue depending on region for quest
-  separate queues for homebrew campaigns / dnd module campaigns
-  in addition (+)
-
+  * users are placed in a queue depending on region for quest
+    separate queues for homebrew campaigns / dnd module campaigns
+    in addition (+)
 * implementing calendar functionality
   dates for the next session
   subscription charge dates
   workflow rule to remind people when their next session is coming up
 
 what might we need to know about the org to implement them?
-
 * Change metadata before deploying
 - Autoresponse rules need to be 
 - email templates 
-
 * character creation page
   * uses callout service 
   * test for this fails on a null, needs to be updated to handle this
