@@ -3,7 +3,7 @@
   * Players should be able to rate other players, but DMs shouldn't rate other DMs
 * Dungeon Lords should get alerted when a DM gets low rating (easy)
 * DM gets alerted when player's rating gets too low (easy)
-* DM's account should be frozen if their rating gets too low (hard)
+* DM's account should be frozen if their rating gets too low (Medium)
 * Users of all types should get emails when their subscription is about to end (intermediate)
 * DMs and players should be able to see their next session on the calendar (intermediate)
 * DMs and players should be able to schedule repeating events (intermediate)
@@ -12,3 +12,8 @@
 
 
 Rating System: Easy, Intermediate, Medium, Hard
+Maps to:
+* Hard   = 8 hours
+* Medium = 6 hours
+* Intermediate = 4 hours
+* easy = 2 hours
