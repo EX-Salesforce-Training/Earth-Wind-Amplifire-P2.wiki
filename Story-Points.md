@@ -16,4 +16,4 @@ Maps to:
 * Hard   = 8 hours
 * Medium = 6 hours
 * Intermediate = 4 hours
-* easy = 2 hours
+* Easy = 2 hours
