@@ -1,4 +1,4 @@
-8/07/2021
+8/09/2021
 * Zack: implemented layout page template, finished register page and will probably implement other template pages as well
 * Greg: got the list of parties to show up at the top of the page, road block getting the party Id when clicking on a party
 * Rafael: worked on the campaign page, might work on another page because the campaign page is simple 
