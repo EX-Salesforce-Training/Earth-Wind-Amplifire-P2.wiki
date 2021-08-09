@@ -1,3 +1,9 @@
+8/07/2021
+* Zack: implemented layout page template, finished register page and will probably implement other template pages as well
+* Greg: got the list of parties to show up at the top of the page, road block getting the party Id when clicking on a party
+* Rafael: worked on the campaign page, might work on another page because the campaign page is simple 
+* Joseph: went over the aura trailhead and worked on the player page, split it up into user info and character info, trying to figure out how to display player info using the player ID
+
 8/06/2021
 * Zack: spent most of yesterday studying for the admin exam
 * Rafael: studied for the admin exam, did the aura components trailhead
