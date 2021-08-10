@@ -1,3 +1,9 @@
+8/10/2021
+* Zack: switched to web-to-lead page, mostly done but the styling is ugly
+* Greg: used SLDS styling to work on his page, working on the calendar now, no roadblocks
+* Rafael: working on campaign page, only one feature, wants to add more functionality to it though
+* Greg: working through the player page, bit of a roadblock with aura components
+
 8/09/2021
 * Zack: implemented layout page template, finished register page and will probably implement other template pages as well
 * Greg: got the list of parties to show up at the top of the page, road block getting the party Id when clicking on a party
