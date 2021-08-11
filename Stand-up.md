@@ -1,3 +1,10 @@
+8/11/2021
+* Greg: worked on the scheduling of DnD sessions, added the calendar to the experience site, trying to get the events to show up on the calendar, 
+        tried both flows + event objects, bit of a roadblock getting this to work
+* Zack: got the web-to-lead page finished, working on the subscription model
+* Rafael: finished his component, working on expanding the functionality of it to display individual records
+* Joseph: working on player page, got it to display the dropdown menu for the character's race, still being mad finnicky
+
 8/10/2021
 * Zack: switched to web-to-lead page, mostly done but the styling is ugly
 * Greg: used SLDS styling to work on his page, working on the calendar now, no roadblocks
