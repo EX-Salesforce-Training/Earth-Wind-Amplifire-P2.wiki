@@ -1,3 +1,9 @@
+8/12/2021
+* Greg: got the calendar set up and put it in an aura component, now they can schedule a campaign, next is to set up rescheduled campaigns
+* Zack: got the subscription plan set up and tested, need to integrate it into an aura component
+* Rafael: finished campaign tables, working on the freeze alert
+* Joseph: adding final touch-ups to the player component, working on notifying the DM if the rating gets too low
+
 8/11/2021
 * Greg: worked on the scheduling of DnD sessions, added the calendar to the experience site, trying to get the events to show up on the calendar, 
         tried both flows + event objects, bit of a roadblock getting this to work
