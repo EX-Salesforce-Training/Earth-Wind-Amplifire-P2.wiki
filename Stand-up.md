@@ -1,3 +1,9 @@
+8/13/2021
+* Greg: spent a lot of time working on the calendar events, had issues making it so users could schedule recurring
+* Zack: built flows to manage subscription plan, next step is to update the aura page for them
+* Rafael: got the users to freeze when their ratings get too low, updating the campaign page for styling
+* Joseph: went through the player page to redo its styling, got the player ratings done, working on DM getting alerted when ratings get too low
+
 8/12/2021
 * Greg: got the calendar set up and put it in an aura component, now they can schedule a campaign, next is to set up rescheduled campaigns
 * Zack: got the subscription plan set up and tested, need to integrate it into an aura component
