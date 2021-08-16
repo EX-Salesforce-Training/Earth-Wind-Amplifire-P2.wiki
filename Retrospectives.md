@@ -1,3 +1,10 @@
+8/16/2021
+ * took time getting used to the aura component because it's less organized
+ * felt like dividing time between the hackathon and the project led to a loss of time that could've been focused on the project
+ * could've saved time by starting with the aura component instead of the aura page
+ * was able to save time by reusing work when creating the aura component + aura page
+ 
+
 8/10/2021
 * lost time working on the login features only to discover from the client that the experience login / registration does not work
 * case-sensitivity and value-providers in aura have been a bit of a troublesome duo
