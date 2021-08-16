@@ -1,3 +1,10 @@
+
+8/16/2021
+* Greg: figured out how to get links to work on the experience site, broke it on the app though
+* Rafael: finished the campaign page, trying to set it up on the experience site, trying to create another component
+* Joseph: finished up his component, got it so DMs don't show for players, cleaned it up with some CSS
+* Zack: finished the subscription plan component
+
 8/13/2021
 * Greg: spent a lot of time working on the calendar events, had issues making it so users could schedule recurring
 * Zack: built flows to manage subscription plan, next step is to update the aura page for them
