@@ -81,10 +81,9 @@
   * Homepage
   * player sign up
   * player profile page
-  * party page
   * character profile page
   * character creation kit
-  * campaign infomation page
+  * campaign information page
 * Apex controllers & extensions
   * player sign up controller
   * player profile controller
@@ -92,6 +91,19 @@
   * character creation controller
   * character profile controller
   * campaign information controller
+* Aura components, associated apex classes
+  * WebToLead
+    * WebToLeadController
+  * CreateSubscription
+    * CreateSubscriptionController
+  * ErrorModal
+  * SuccessModal
+  * party
+    * partyController
+  * PlayerComponent
+    * PlayerAura
+  * dmAlertRatingLow
+    * playerAlertAura
 * triggers
 * additional apex code
   * 
