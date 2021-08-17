@@ -87,7 +87,7 @@
   * online is cheapest option
   * each region has different price available
 
-## Experiance Cloud Site
+## Experience Cloud Site
 * Visualforce Pages
   * Homepage
   * player sign up
@@ -118,6 +118,8 @@
 * Aura Events
   * closeModal
 * triggers
+  * Subscription Plan
+    * Ensure unique user for each subscription plan
 * additional apex code
   * 
 * Testing requirements
