@@ -1,3 +1,8 @@
+8/17/2021 
+* Greg: finished the session scheduler, pushed it to the repo, started adding to the presentation
+
+*
+ 
 
 8/16/2021
 * Greg: figured out how to get links to work on the experience site, broke it on the app though
