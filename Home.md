@@ -104,6 +104,8 @@
     * PlayerAura
   * dmAlertRatingLow
     * playerAlertAura
+* Aura Events
+  * closeModal
 * triggers
 * additional apex code
   * 
