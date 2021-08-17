@@ -51,10 +51,21 @@
 
 ## Process Automation
 * Workflows
+  * Subscription Plan
+    * Send Email Notification
+      * sends an email alert to a user when their subscription plan is about to expire
+  * User
+    * Player rating is too low
+      * sends an email alert to all dungeon masters when a player's rating is too low
 * Processes
 * Approval Processes
   * new players should be sent for approval to the Dungeon King in charge of the realm
 * Flows
+  * Subscription Plan
+    * Subscription Plan Scheduled
+      * deletes or updates a subscription plan's expiration date if it is near expiration
+    * Subscription Plan Update
+      * set an appropriate expiration date on a subscription plan when it is created
 * Validation rules
   * no profanity in usernames
 
