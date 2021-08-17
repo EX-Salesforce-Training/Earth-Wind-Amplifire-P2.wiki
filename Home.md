@@ -48,6 +48,8 @@
 ## Triggers
 * region
   * if region state not in realms state multi-select picklist return error
+* Subscription Plan
+  * Ensure unique user for each subscription plan
 
 ## Process Automation
 * Workflows
@@ -117,9 +119,6 @@
     * playerAlertAura
 * Aura Events
   * closeModal
-* triggers
-  * Subscription Plan
-    * Ensure unique user for each subscription plan
 * additional apex code
   * 
 * Testing requirements
