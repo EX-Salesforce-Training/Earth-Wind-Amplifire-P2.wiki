@@ -1,3 +1,12 @@
+8/18/2021
+* should've coordinated the styling between each page
+* should have implemented a landing page
+* testing slide, future sprints slide
+* never specified why we implemented our features, should have clarified that this was what the client asked for
+* should have mentioned that we met with the client weekly and were in constant contact with them
+* sample data was unprofessional
+* should have added a list-view for the campaigns that led to the campaign description
+
 8/16/2021
  * took time getting used to the aura component because it's less organized
  * felt like dividing time between the hackathon and the project led to a loss of time that could've been focused on the project
