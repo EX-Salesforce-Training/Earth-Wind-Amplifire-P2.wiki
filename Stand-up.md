@@ -1,3 +1,9 @@
+8/18/2021
+* Greg: finished up with documentation to his components, worked on the slides, practiced presentation, set up the org for quick deployment
+* Zack: finished up the slides, added finishing touches to the experience site, no roadblocks
+* Rafael: finished up implementing testing of this components, practiced presenting, no roadblocks
+* Joseph: worked on his slides and practicing the presentation
+
 8/17/2021 
 * Greg: finished the session scheduler, pushed it to the repo, started adding to the presentation
 * Rafael: finished campaign page
