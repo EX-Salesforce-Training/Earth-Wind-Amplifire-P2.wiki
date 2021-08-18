@@ -14,3 +14,4 @@ Sprint 4: Refinements for Randstad group interview End 8/24/2021
 * Calendar rerender after submit
 * Session title or info on event
 * Campaign list view, image, and description
+* Link new character to new user
