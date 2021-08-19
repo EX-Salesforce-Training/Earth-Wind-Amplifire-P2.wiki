@@ -1,3 +1,9 @@
+8/19/2021
+* Greg: did our presentation yesterday, we made our sprint planning, worked on getting the calendar to rerender, found a way but it's a bit rough
+* Zack: has a way to fix the campaign page, is being finnicky
+* Rafael: having issues deploying, bit of a road block
+* Joseph: working on the player component
+
 8/18/2021
 * Greg: finished up with documentation to his components, worked on the slides, practiced presentation, set up the org for quick deployment
 * Zack: finished up the slides, added finishing touches to the experience site, no roadblocks
