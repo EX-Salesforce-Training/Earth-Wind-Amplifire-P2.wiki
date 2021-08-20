@@ -1,3 +1,9 @@
+8/20/2021
+* Greg: updated the slides, cleaned up the styling, having trouble setting the background image 
+* Zack: mostly done fixing up the campaign page, still need to fix the exit + join buttons
+* Rafael: having trouble with the landing page
+* Joseph: needs to redo the styling of the player + player info page
+
 8/19/2021
 * Greg: did our presentation yesterday, we made our sprint planning, worked on getting the calendar to rerender, found a way but it's a bit rough
 * Zack: has a way to fix the campaign page, is being finnicky
